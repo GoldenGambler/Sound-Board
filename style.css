@@ -297,7 +297,8 @@ button span{
     .ultra {
         gap: 10px;
         grid-template-columns: repeat(4, 1fr);
-        height: auto;
+        min-height: 100vh; /* ensure we can center vertically */
+        place-content: center; /* center grid horizontally and vertically */
         padding: 12px 8px;
     }
 
