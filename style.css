@@ -1,0 +1,326 @@
+body {
+    background-color: black;
+}
+
+.ultra{
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 22px 28px;
+    place-content: center;
+    place-items: center;
+    height: 100vh;
+}
+
+.ultra .set {
+    display: contents;
+}
+
+button {
+    height: 72px;
+    width: 200px;
+    border-radius: 20px;
+    backdrop-filter: blur(4px);
+    margin: 5px;
+    padding: 0 24px;
+    border: none;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+    background-color: rgba(10, 10, 10, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #cccccc;
+}
+
+button:hover{
+    transform: scale(1.08);
+}
+
+button span{
+    color: black;
+    font-weight: bold;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.neon1 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #0d3aa6, #0088aa),
+        linear-gradient(90deg, #0088aa, #0d3aa6);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #005577aa, 0 0 18px #0d3aa6aa;
+}
+.neon1:hover {
+    box-shadow: 0 0 16px #0088aa, 0 0 30px #0d3aa6;
+}
+
+
+.neon2 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #b01855, #99008f),
+        linear-gradient(90deg, #99008f, #b01855);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #660066aa, 0 0 18px #b01855aa;
+}
+.neon2:hover {
+    box-shadow: 0 0 16px #99008f, 0 0 30px #b01855;
+}
+
+
+.neon3 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #008800, #00995c),
+        linear-gradient(90deg, #00995c, #008800);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #006633aa, 0 0 18px #008800aa;
+}
+.neon3:hover {
+    box-shadow: 0 0 16px #00995c, 0 0 30px #008800;
+}
+
+
+.neon4 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #b32400, #cc4400),
+        linear-gradient(90deg, #cc4400, #b32400);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #802000aa, 0 0 18px #b32400aa;
+}
+.neon4:hover {
+    box-shadow: 0 0 16px #cc4400, 0 0 30px #b32400;
+}
+
+
+.neon5 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #3a0091, #5a00b8),
+        linear-gradient(90deg, #5a00b8, #3a0091);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #26006baa, 0 0 18px #3a0091aa;
+}
+.neon5:hover {
+    box-shadow: 0 0 16px #5a00b8, 0 0 30px #3a0091;
+}
+
+
+.neon6 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #0066aa, #00998f),
+        linear-gradient(90deg, #00998f, #0066aa);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #005577aa, 0 0 18px #0066aaaa;
+}
+.neon6:hover {
+    box-shadow: 0 0 16px #00998f, 0 0 30px #0066aa;
+}
+
+
+.neon7 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #8c6d00, #b38f00),
+        linear-gradient(90deg, #b38f00, #8c6d00);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #665000aa, 0 0 18px #8c6d00aa;
+}
+.neon7:hover {
+    box-shadow: 0 0 16px #b38f00, 0 0 30px #8c6d00;
+}
+
+.neon8 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #00bbaa, #009966),
+        linear-gradient(90deg, #009966, #00bbaa);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #006644aa, 0 0 18px #00bbaa;
+}
+.neon8:hover {
+    box-shadow: 0 0 16px #009966, 0 0 30px #00bbaa;
+}
+
+.neon9 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #991a66, #b3005c),
+        linear-gradient(90deg, #b3005c, #991a66);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #660038aa, 0 0 18px #991a66aa;
+}
+.neon9:hover {
+    box-shadow: 0 0 16px #b3005c, 0 0 30px #991a66;
+}
+
+.neon10 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #004a99, #007a99),
+        linear-gradient(90deg, #007a99, #004a99);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #003355aa, 0 0 18px #004a99aa;
+}
+.neon10:hover {
+    box-shadow: 0 0 16px #007a99, 0 0 30px #004a99;
+}
+
+.neon11 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #003d33, #00695c),
+        linear-gradient(90deg, #00695c, #003d33);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        0 0 12px #003d33aa,
+        0 0 24px #00695caa;
+}
+
+.neon12 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #4a001f, #7a003c),
+        linear-gradient(90deg, #7a003c, #4a001f);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        0 0 12px #4a001faa,
+        0 0 24px #7a003caa;
+}
+
+.neon13 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #7a2156, #9a0a7a),
+        linear-gradient(90deg, #9a0a7a, #7a2156);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #7a0a7aaa, 0 0 18px #9a0a7aaa;
+}
+.neon13:hover { box-shadow: 0 0 14px #9a0a7a, 0 0 26px #7a2156; }
+
+.neon14 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #5f8f00, #4b7600),
+        linear-gradient(90deg, #4b7600, #5f8f00);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #4b7600aa, 0 0 18px #5f8f00aa;
+}
+.neon14:hover { box-shadow: 0 0 14px #5f8f00, 0 0 26px #4b7600; }
+
+.neon15 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #007f8f, #0066aa),
+        linear-gradient(90deg, #0066aa, #007f8f);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #006f8faa, 0 0 18px #0066aaaa;
+}
+.neon15:hover { box-shadow: 0 0 14px #007f8f, 0 0 26px #0066aa; }
+
+.neon16 {
+    border: 2px solid transparent;
+    background-image:
+        linear-gradient(45deg, #a34f00, #8a3300),
+        linear-gradient(90deg, #8a3300, #a34f00);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px #8a3300aa, 0 0 18px #a34f00aa;
+}
+.neon16:hover { box-shadow: 0 0 14px #a34f00, 0 0 26px #8a3300; }
+
+.neon13 span,
+.neon14 span,
+.neon15 span,
+.neon16 span {
+    color: black;
+}
+
+.controls {
+    grid-column: 1 / -1;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.volume-slider {
+    width: 260px;
+    accent-color: #ffffff;
+}
+
+.volume-slider.purple {
+    accent-color: #a020f0;
+}
+
+@media (max-width: 1024px) and (min-width: 601px) {
+    .ultra {
+        gap: 18px 20px;
+        grid-template-columns: repeat(4, auto);
+        height: 100vh;
+    }
+
+    button {
+        width: 170px;
+        height: 66px;
+        font-size: 18px;
+        padding: 0 20px;
+        border-radius: 18px;
+    }
+
+    button span {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .ultra {
+        gap: 10px;
+        grid-template-columns: repeat(4, 1fr);
+        height: auto;
+        padding: 12px 8px;
+    }
+
+    button {
+        width: calc((100vw - 56px) / 4);
+        height: calc((100vw - 56px) / 4);
+        padding: 0;
+        border-radius: 12px;
+        font-size: 14px;
+        margin: 0;
+        min-width: 64px;
+    }
+
+    button span {
+        font-size: 13px;
+        line-height: 1;
+        word-break: break-word;
+    }
+
+    .neon1, .neon2, .neon3, .neon4, .neon5, .neon6, .neon7, .neon8,
+    .neon9, .neon10, .neon11, .neon12, .neon13, .neon14, .neon15, .neon16 {
+        box-shadow: 0 0 8px rgba(0,0,0,0.35);
+    }
+    
+    button:hover { transform: none; }
+}
